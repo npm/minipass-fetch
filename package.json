@@ -66,6 +66,6 @@
     "//@npmcli/template-oss": "This file is partially managed by @npmcli/template-oss. Edits may be overwritten.",
     "version": "5.2.1",
     "publish": "true",
-    "backportAutomation": "true"
+    "backportAutomation": true
   }
 }
