@@ -30,7 +30,7 @@
     "abort-controller": "^3.0.0",
     "abortcontroller-polyfill": "~1.7.3",
     "form-data": "^4.0.0",
-    "iconv-lite": "^0.7.2",
+    "iconv-lite": "^1.1.0",
     "nock": "^15.0.7",
     "parted": "^0.1.1",
     "string-to-arraybuffer": "^1.0.2",
@@ -42,7 +42,7 @@
     "minizlib": "^3.0.1"
   },
   "optionalDependencies": {
-    "iconv-lite": "^0.7.2"
+    "iconv-lite": "^1.1.0"
   },
   "repository": {
     "type": "git",
